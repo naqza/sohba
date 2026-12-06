@@ -1,0 +1,78 @@
+{
+  "id": "/sohba/",
+  "name": "صحبة",
+  "short_name": "صحبة",
+  "description": "شبكة أصدقائك في مصر: منشورات، صور وفيديو، مجموعات، ورسايل.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/sohba/?src=pwa",
+  "scope": "/sohba/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "portrait",
+  "theme_color": "#2C2478",
+  "background_color": "#F5F6FA",
+  "categories": [
+    "social",
+    "communication"
+  ],
+  "icons": [
+    {
+      "src": "icon-72-v4.png",
+      "sizes": "72x72",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192-v4.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512-v4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-192-v4.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-maskable-512-v4.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "منشور جديد",
+      "short_name": "منشور",
+      "url": "/sohba/#/compose",
+      "icons": [
+        {
+          "src": "icon-192-v4.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "الرسائل",
+      "short_name": "الرسائل",
+      "url": "/sohba/#/messages",
+      "icons": [
+        {
+          "src": "icon-192-v4.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
